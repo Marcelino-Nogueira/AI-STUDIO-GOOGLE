@@ -1,0 +1,7 @@
+{
+  "name": "VisualClone AI",
+  "description": "A premium SaaS for content creators to clone visual structures of social media posts without infringing on copyrights, using Gemini 3 intelligence.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
